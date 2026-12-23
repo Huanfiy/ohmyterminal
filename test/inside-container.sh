@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# oh-my-linux 容器内测试脚本（由 test/docker-test.sh 调用，以 root 身份运行）
+# ohmyterminal 容器内测试脚本（由 test/docker-test.sh 调用，以 root 身份运行）
 #
 # 流程：
 #   1. 准备环境：安装 sudo，创建带免密 sudo 的普通用户 tester（模拟真机场景）
@@ -12,7 +12,7 @@
 
 set -euo pipefail
 
-REPO="/opt/oh-my-linux"
+REPO="/opt/ohmyterminal"
 TEST_USER="tester"
 export DEBIAN_FRONTEND=noninteractive
 
@@ -95,7 +95,7 @@ if [ "${OML_TEST_FCITX5:-0}" = "1" ]; then
   check "Alpha-white 主题已安装" test -f "$TESTER_HOME/.local/share/fcitx5/themes/Alpha-white/theme.conf"
   check "classicui 已启用 Alpha-white 主题" grep -q '^Theme=Alpha-white' "$TESTER_HOME/.config/fcitx5/conf/classicui.conf"
   check "environment.d 输入法环境变量已写入" grep -q 'GTK_IM_MODULE=fcitx' "$TESTER_HOME/.config/environment.d/95-fcitx5.conf"
-  check ".xprofile 输入法配置块已写入" grep -q 'oh-my-linux fcitx5' "$TESTER_HOME/.xprofile"
+  check ".xprofile 输入法配置块已写入" grep -q 'ohmyterminal fcitx5' "$TESTER_HOME/.xprofile"
   check "fcitx5 profile 已预置 rime" grep -q 'Name=rime' "$TESTER_HOME/.config/fcitx5/profile"
   check "autostart 桌面项已配置" test -f "$TESTER_HOME/.config/autostart/org.fcitx.Fcitx5.desktop"
 else

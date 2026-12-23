@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# oh-my-linux · zsh + tmux 终端环境离线安装脚本
+# ohmyterminal · zsh + tmux 终端环境离线安装脚本
 #
 # 功能：离线安装 zsh、Oh My Zsh、Powerlevel10k 主题、zsh 插件、tmux、Oh My Tmux
 # 支持：Debian 系发行版（Debian/Ubuntu 及其衍生版）
@@ -110,7 +110,7 @@ trap 'handle_error' ERR
 # 初始化日志
 init_logs() {
   touch "$PROGRESS_FILE"
-  echo "# oh-my-linux zsh & tmux 安装日志 - $(date)" > "$LOG_FILE"
+  echo "# ohmyterminal zsh & tmux 安装日志 - $(date)" > "$LOG_FILE"
   info "安装日志位置: $LOG_FILE"
 }
 
@@ -429,7 +429,7 @@ main() {
   parse_args "$@"
 
   echo -e "${CYAN}=====================================================${RESET}"
-  echo -e "${CYAN}      oh-my-linux · zsh & tmux 离线安装              ${RESET}"
+  echo -e "${CYAN}     ohmyterminal · zsh & tmux 离线安装              ${RESET}"
   echo -e "${CYAN}=====================================================${RESET}"
   echo ""
 

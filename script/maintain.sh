@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# oh-my-linux 维护脚本：更新子模块 / 生成离线安装包
+# ohmyterminal 维护脚本：更新子模块 / 生成离线安装包
 
 set -euo pipefail
 
@@ -9,7 +9,7 @@ ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 # shellcheck source=script/common.sh
 source "$ROOT_DIR/script/common.sh"
 
-PKG_BASENAME="oh-my-linux"
+PKG_BASENAME="ohmyterminal"
 
 need_cmd() {
   command_exists "$1" || die "缺少命令：$1"
@@ -23,7 +23,7 @@ usage() {
 
 命令:
   update   更新子模块仓库（会拉取远端最新提交，并更新本地子模块指针）
-  create   生成离线包：dist/oh-my-linux_YYYYMMDD.tar.gz
+  create   生成离线包：dist/ohmyterminal_YYYYMMDD.tar.gz
 EOF
 }
 

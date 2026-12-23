@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# oh-my-linux 公共函数库
+# ohmyterminal 公共函数库
 #
 # 由各安装/维护脚本 source 使用，调用方可预先设置以下变量：
 #   PROGRESS_FILE   步骤进度文件路径（使用 is_step_done/mark_step_* 时必需）

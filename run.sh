@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# oh-my-linux 统一入口：安装终端 / 输入法、更新子模块、生成离线包。
+# ohmyterminal 统一入口：安装终端 / 输入法、更新子模块、生成离线包。
 
 set -euo pipefail
 
@@ -17,7 +17,7 @@ usage() {
   install terminal  安装 Zsh + Oh My Zsh + Powerlevel10k + 插件 + Tmux
   install im        安装 fcitx5 + Rime 输入法（无图形会话时自动跳过）
   update            更新子模块到远端最新提交（指针变更需自行提交）
-  create            生成离线包：dist/oh-my-linux_YYYYMMDD.tar.gz
+  create            生成离线包：dist/ohmyterminal_YYYYMMDD.tar.gz
 
 安装选项:
   -y, --unattended   无人值守安装

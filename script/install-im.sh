@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# oh-my-linux · fcitx5 + Rime 中文输入法安装脚本
+# ohmyterminal · fcitx5 + Rime 中文输入法安装脚本
 #
 # 功能：安装 fcitx5、fcitx5-rime，配置 rime-ice 词库与 Alpha-white 候选框主题
 # 支持：Debian 系发行版（主要验证于 Ubuntu 22.04/24.04），仅限图形桌面环境
@@ -191,16 +191,16 @@ EOF
 
   # ~/.xprofile 中维护带标记的配置块，重复执行时先清除旧块再追加
   touch "${XPROFILE_FILE}"
-  sed -i '/^# >>> oh-my-linux fcitx5 >>>$/,/^# <<< oh-my-linux fcitx5 <<<$/d' "${XPROFILE_FILE}"
+  sed -i '/^# >>> ohmyterminal fcitx5 >>>$/,/^# <<< ohmyterminal fcitx5 <<<$/d' "${XPROFILE_FILE}"
   cat >> "${XPROFILE_FILE}" <<'EOF'
-# >>> oh-my-linux fcitx5 >>>
+# >>> ohmyterminal fcitx5 >>>
 export GTK_IM_MODULE=fcitx
 export QT_IM_MODULE=fcitx
 export XMODIFIERS=@im=fcitx
 export INPUT_METHOD=fcitx5
 export SDL_IM_MODULE=fcitx5
 export GLFW_IM_MODULE=fcitx5
-# <<< oh-my-linux fcitx5 <<<
+# <<< ohmyterminal fcitx5 <<<
 EOF
   info "已写入 ${XPROFILE_FILE}"
 

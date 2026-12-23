@@ -1,6 +1,6 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-# oh-my-linux — Debian 系新机基础环境一键配置
+# ohmyterminal — Debian 系新机终端与基础环境一键配置
 
 面向虚拟机与新装 Linux 机器的基础工具配置包：克隆仓库或解压离线包后执行 `./run.sh install terminal`，得到配置完毕的 **Zsh + Oh My Zsh + Powerlevel10k + 常用插件 + Tmux + Oh My Tmux** 终端环境；图形桌面机器可执行 `./run.sh install im`，得到 **fcitx5 + Rime + rime-ice 词库** 中文输入环境。
 
@@ -50,7 +50,7 @@
 ### 方式一：从 git 仓库安装
 
 ```bash
-git clone --recurse-submodules <本仓库地址> && cd ohmylinux
+git clone --recurse-submodules <本仓库地址> && cd ohmyterminal
 ./run.sh install terminal                # 终端环境（交互模式）
 ./run.sh install terminal --unattended   # 终端环境（无人值守，适合批量部署）
 ./run.sh install im                      # 输入法（仅图形桌面机器需要）
@@ -65,7 +65,7 @@ git clone --recurse-submodules <本仓库地址> && cd ohmylinux
 
 ### 方式二：离线包安装（目标机器无网络）
 
-1. 在有网络的机器上执行 `./run.sh create`，得到 `dist/oh-my-linux_YYYYMMDD.tar.gz`
+1. 在有网络的机器上执行 `./run.sh create`，得到 `dist/ohmyterminal_YYYYMMDD.tar.gz`
 2. 拷贝至目标机器解压，进入目录执行上述安装命令
 
 离线包包含相同的 `run.sh` 与 `script/` 结构、第三方组件和本地资源；Oh My Zsh 直接使用内置模板生成配置，无需额外下载官方安装器。打包会优先复用本地 rime-ice 词库，缺少时尝试下载；若下载失败会告警，此时终端仍可离线安装，输入法安装则需要联网获取词库。
@@ -107,7 +107,7 @@ apt 依赖（`zsh`、`tmux`、`git`、`fontconfig`、fcitx5 相关包）不包�
 ```bash
 git submodule update --init --recursive   # 首次克隆后初始化子模块
 ./run.sh update                           # 拉取子模块远端更新（指针变更需自行提交）
-./run.sh create                           # 生成离线包 dist/oh-my-linux_YYYYMMDD.tar.gz
+./run.sh create                           # 生成离线包 dist/ohmyterminal_YYYYMMDD.tar.gz
 ```
 
 ## 📝 安装后提示

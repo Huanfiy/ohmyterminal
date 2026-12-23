@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# oh-my-linux Docker 测试矩阵（宿主机入口）
+# ohmyterminal Docker 测试矩阵（宿主机入口）
 #
 # 在多个 Debian 系发行版容器中执行安装脚本并验证结果。
 # 仓库以只读方式挂载进容器，所有安装行为均发生在容器内部，不影响宿主机。
@@ -14,7 +14,7 @@ set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 LOG_DIR="$ROOT_DIR/.tmp/test-logs"
-MOUNT_POINT="/opt/oh-my-linux"
+MOUNT_POINT="/opt/ohmyterminal"
 
 DEFAULT_IMAGES=(ubuntu:22.04 ubuntu:24.04 debian:12)
 IMAGES=()
@@ -50,7 +50,7 @@ declare -a RESULTS=()
 FAILED=0
 
 echo "========================================================"
-echo " oh-my-linux Docker 测试矩阵"
+echo " ohmyterminal Docker 测试矩阵"
 echo " 镜像: ${IMAGES[*]}"
 echo " 完整 fcitx5 测试: $([ "$FULL_TEST" = "1" ] && echo 开启 || echo 关闭)"
 echo " 日志目录: $LOG_DIR"
